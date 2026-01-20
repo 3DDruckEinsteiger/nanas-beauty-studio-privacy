@@ -5,9 +5,10 @@
 ## 1. Verantwortlicher
 
 Nana's Beauty Studio
-(Deine vollständige Adresse hier einfügen)
+Pirnaer Landstraße 197
+01257 Dresden
 
-E-Mail: (Deine E-Mail-Adresse hier einfügen)
+E-Mail: kontakt@nanasbeautystudio.de
 
 ## 2. Art der Datenverarbeitung
 
@@ -43,7 +44,7 @@ Sie haben das Recht auf:
 ## 7. Kontakt
 
 Bei Fragen zum Datenschutz kontaktieren Sie uns unter:
-(Deine E-Mail-Adresse hier einfügen)
+kontakt@nanasbeautystudio.de
 
 ## 8. Änderungen
 
