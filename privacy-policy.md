@@ -26,13 +26,25 @@ Wenn Sie über die App die Website besuchen oder das Buchungssystem (Treatwell) 
 
 ## 4. Cookies und Tracking
 
-Die App selbst verwendet keine Cookies oder Tracking-Mechanismen. Die eingebundene Website kann jedoch Cookies verwenden. Bitte beachten Sie die Datenschutzerklärung der Website.
+Die App verwendet **keine Cookies und kein Tracking**.
 
-## 5. Weitergabe von Daten
+Die App nutzt einen nicht-persistenten Datenspeicher (WKWebsiteDataStore.nonPersistent). Das bedeutet:
+- **Keine Cookies werden zwischen App-Sitzungen gespeichert**
+- Alle temporären Website-Daten werden beim Schließen der App gelöscht
+- **Kein Tracking von Nutzern ist möglich**
+- Es werden keine Daten für Werbezwecke gesammelt oder geteilt
+
+Die eingebundene Website kann während einer Sitzung temporäre Cookies verwenden, diese werden jedoch beim Beenden der App automatisch gelöscht und nicht dauerhaft gespeichert.
+
+## 5. App Tracking Transparency
+
+Die App führt **kein Tracking** durch und benötigt daher keine Tracking-Erlaubnis gemäß Apples App Tracking Transparency Framework. Es werden keine Daten gesammelt, die zur Verfolgung von Nutzern über Apps oder Websites anderer Unternehmen hinweg verwendet werden könnten.
+
+## 6. Weitergabe von Daten
 
 Es werden keine Daten an Dritte weitergegeben.
 
-## 6. Ihre Rechte
+## 7. Ihre Rechte
 
 Sie haben das Recht auf:
 - Auskunft über Ihre gespeicherten Daten
@@ -41,11 +53,11 @@ Sie haben das Recht auf:
 - Einschränkung der Verarbeitung
 - Widerspruch gegen die Verarbeitung
 
-## 7. Kontakt
+## 8. Kontakt
 
 Bei Fragen zum Datenschutz kontaktieren Sie uns unter:
 kontakt@nanasbeautystudio.de
 
-## 8. Änderungen
+## 9. Änderungen
 
 Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen.
